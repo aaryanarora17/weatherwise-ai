@@ -1,0 +1,17 @@
+.tools
+agent-tools
+agent-transcripts
+canvases
+mcps
+terminals
+**/.env
+**/.env.local
+**/.env.*.local
+**/venv
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+**/.next
+.ruff_cache
+*.log

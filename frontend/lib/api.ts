@@ -1,5 +1,6 @@
 export const API = (
-  process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000"
+  process.env.NEXT_PUBLIC_API_URL ??
+  (process.env.NODE_ENV === "production" ? "" : "http://localhost:8000")
 ).replace(/\/$/, "");
 export async function api<T>(path: string, init?: RequestInit): Promise<T> {
   const controller = new AbortController();

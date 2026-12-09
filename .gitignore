@@ -5,6 +5,9 @@ __pycache__/
 .pytest_cache/
 .env
 .env.local
+.vercel/
+.env.*.local
+.ruff_cache/
 !.env.example
 .tools/
 agent-tools/
